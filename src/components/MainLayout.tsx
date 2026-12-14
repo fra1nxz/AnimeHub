@@ -43,11 +43,11 @@ const MainLayout = () => {
 
     useEffect(() => {
         try {
-        localStorage.setItem("favorites", JSON.stringify(favorites))
-            
+            localStorage.setItem("favorites", JSON.stringify(favorites))
+
         } catch (error) {
             console.log(error);
-            
+
         }
     }, [favorites])
 

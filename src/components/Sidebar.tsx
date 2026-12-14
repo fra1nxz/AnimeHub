@@ -19,7 +19,7 @@ const Sidebar = ({ filter, setFilter }: { filter: string; setFilter: (filter: st
             <ul className="sidebar-list">
                 {genresAnime.map((item) => (
                     <li key={item.name} className="sidebar-item">
-                        <button type="button" onClick={() => setFilter(item.filter)}>
+                        <button className="sidebar-btn" type="button" onClick={() => setFilter(item.filter)}>
                             {item.name}
                         </button>
                     </li>

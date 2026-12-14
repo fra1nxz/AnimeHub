@@ -59,6 +59,13 @@ a {
   margin: 0;
 }
 
+.sidebar-btn {
+  border: none;
+  color: inherit;
+  background-color: inherit;
+  cursor: pointer;
+}
+
 .sidebar-item:hover,
 .navbar-items:hover {
   cursor: pointer;
