@@ -64,6 +64,7 @@ a {
   color: inherit;
   background-color: inherit;
   cursor: pointer;
+  font-size: 16px;
 }
 
 .sidebar-item:hover,
